@@ -1,0 +1,198 @@
+export const translations = {
+  fr: {
+    header: {
+      logo: 'KidsToys DZ',
+      tagline: 'Le Paradis des Jouets',
+      nav: {
+        home: 'Accueil',
+        categories: 'Catégories',
+        new: 'Nouveautés',
+        offers: 'Offres',
+        contact: 'Contact',
+      },
+    },
+    hero: {
+      title: 'KidsToys DZ',
+      subtitle: 'Le Paradis des Jouets',
+      description: 'Des milliers de jouets pour rendre vos enfants heureux',
+      ctaPrimary: 'Start Playing',
+      ctaSecondary: 'Découvrir',
+    },
+    categories: {
+      title: 'Catégories',
+      items: {
+        toys: 'Jouets',
+        puzzles: 'Puzzles',
+        learning: 'Jeux Éducatifs',
+        outdoor: 'Extérieur',
+        gifts: 'Cadeaux',
+      },
+    },
+    products: {
+      title: 'Nos Jouets',
+      items: [
+        {
+          name: 'Blocs de Construction Arc-en-ciel',
+          age: '2-5 ans',
+          category: 'Jouets',
+        },
+        {
+          name: 'Set de Puzzles Éducatifs',
+          age: '3-7 ans',
+          category: 'Puzzles',
+        },
+        {
+          name: 'Piano Jouet Musical',
+          age: '3-8 ans',
+          category: 'Apprentissage',
+        },
+        {
+          name: 'Set de Balles Extérieur',
+          age: '4-10 ans',
+          category: 'Extérieur',
+        },
+        {
+          name: 'Ours en Peluche',
+          age: '0-5 ans',
+          category: 'Cadeaux',
+        },
+        {
+          name: 'Circuit de Voitures de Course',
+          age: '5-12 ans',
+          category: 'Jouets',
+        },
+        {
+          name: 'Kit Art & Artisanat',
+          age: '4-10 ans',
+          category: 'Apprentissage',
+        },
+        {
+          name: 'Maison de Poupée',
+          age: '3-8 ans',
+          category: 'Jouets',
+        },
+      ],
+    },
+    offers: {
+      title: 'Offres Spéciales!',
+      discount: '-30%',
+      description: 'Sur tous les jouets éducatifs',
+      ctaPrimary: 'Voir les Offres',
+      ctaSecondary: 'Découvrir',
+    },
+    footer: {
+      description: 'Le meilleur magasin de jouets en Algérie',
+      contact: 'Contact',
+      whatsapp: 'WhatsApp',
+      delivery: 'Livraison',
+      deliveryHome: 'Livraison à domicile',
+      deliveryArea: 'Toute l\'Algérie',
+      stores: 'Nos magasins',
+      storesCities: 'Alger, Oran, Constantine',
+      quickLinks: 'Liens Rapides',
+      about: 'À propos',
+      terms: 'Conditions de vente',
+      returns: 'Politique de retour',
+      faq: 'FAQ',
+      copyright: '© 2025 KidsToys DZ - Tous droits réservés',
+    },
+  },
+  ar: {
+    header: {
+      logo: 'KidsToys DZ',
+      tagline: 'جنة الألعاب',
+      nav: {
+        home: 'الرئيسية',
+        categories: 'الفئات',
+        new: 'جديد',
+        offers: 'العروض',
+        contact: 'اتصل بنا',
+      },
+    },
+    hero: {
+      title: 'KidsToys DZ',
+      subtitle: 'جنة الألعاب للأطفال',
+      description: 'آلاف الألعاب لإسعاد أطفالك',
+      ctaPrimary: 'ابدأ اللعب',
+      ctaSecondary: 'اكتشف',
+    },
+    categories: {
+      title: 'الفئات',
+      items: {
+        toys: 'ألعاب',
+        puzzles: 'أحجيات',
+        learning: 'ألعاب تعليمية',
+        outdoor: 'في الهواء الطلق',
+        gifts: 'هدايا',
+      },
+    },
+    products: {
+      title: 'ألعابنا',
+      items: [
+        {
+          name: 'مكعبات البناء قوس قزح',
+          age: '2-5 سنوات',
+          category: 'ألعاب',
+        },
+        {
+          name: 'مجموعة الألغاز التعليمية',
+          age: '3-7 سنوات',
+          category: 'أحجيات',
+        },
+        {
+          name: 'بيانو موسيقي للأطفال',
+          age: '3-8 سنوات',
+          category: 'تعليمية',
+        },
+        {
+          name: 'مجموعة كرات اللعب الخارجي',
+          age: '4-10 سنوات',
+          category: 'خارجية',
+        },
+        {
+          name: 'دب محشو ناعم',
+          age: '0-5 سنوات',
+          category: 'هدايا',
+        },
+        {
+          name: 'مضمار سيارات السباق',
+          age: '5-12 سنة',
+          category: 'ألعاب',
+        },
+        {
+          name: 'مجموعة الفنون والحرف',
+          age: '4-10 سنوات',
+          category: 'تعليمية',
+        },
+        {
+          name: 'مجموعة منزل الدمى',
+          age: '3-8 سنوات',
+          category: 'ألعاب',
+        },
+      ],
+    },
+    offers: {
+      title: 'عروض خاصة!',
+      discount: '-30%',
+      description: 'على جميع الألعاب التعليمية',
+      ctaPrimary: 'شاهد العروض',
+      ctaSecondary: 'اكتشف',
+    },
+    footer: {
+      description: 'أفضل متجر ألعاب في الجزائر',
+      contact: 'اتصل بنا',
+      whatsapp: 'واتساب',
+      delivery: 'التوصيل',
+      deliveryHome: 'التوصيل للمنزل',
+      deliveryArea: 'جميع أنحاء الجزائر',
+      stores: 'متاجرنا',
+      storesCities: 'الجزائر، وهران، قسنطينة',
+      quickLinks: 'روابط سريعة',
+      about: 'من نحن',
+      terms: 'شروط البيع',
+      returns: 'سياسة الإرجاع',
+      faq: 'الأسئلة الشائعة',
+      copyright: '© 2025 KidsToys DZ - جميع الحقوق محفوظة',
+    },
+  },
+};
